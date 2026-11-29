@@ -32,7 +32,7 @@
   "nome": "Informedia FM 106.3",
   "logo": "",
   "local": "São João da Madeira, Portugal",
-  "url": "https://stream-176.surfernetwork.com/vpbuzz4fxuzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2cGJ1eno0Znh1enV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ik1qcEp1QVRjUnIyTEJYalF1dU5KMHciLCJpYXQiOjE3OTU5NjIyMjIsImV4cCI6MTc5NTk2MjI4Mn0.UGxhHsr-U_CHtJrpTUkRPTGGVS39AFFdnMwcxWyxZB8",
+  "url": "https://stream-176.surfernetwork.com/vpbuzz4fxuzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2cGJ1eno0Znh1enV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlpSQ2gtWGxMUWFPbmJ5U3hUWWFWZXciLCJpYXQiOjE3OTU5OTI5NzMsImV4cCI6MTc5NTk5MzAzM30.O5kW9JMl4DGH915-p2pUcJeskov0z2dgJfUTZM-E6io",
   "fonte": "radiogarden",
   "regiao": "Aveiro"
  },
@@ -261,7 +261,7 @@
   "nome": "Rádio ESDG",
   "logo": "",
   "local": "Beja, Portugal",
-  "url": "https://stream-177.surfernetwork.com/0emqj6gcjpzvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIwZW1xajZnY2pwenZ2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InZGT2FPUlhuVDY2TzVEcHpmU3lObVEiLCJpYXQiOjE3OTU5NjIyMTQsImV4cCI6MTc5NTk2MjI3NH0.ZPP5nOqQv-no2fbC2SNMKl0Fmuw8UrzLeUEli2cs9_w",
+  "url": "https://stream-177.surfernetwork.com/0emqj6gcjpzvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIwZW1xajZnY2pwenZ2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InljSW5URVRNVEJxcGQtZVQxNTZ3ZGciLCJpYXQiOjE3OTU5OTI5NjQsImV4cCI6MTc5NTk5MzAyNH0.uBz30AZi2wFoKwhzSIfw3LaOm-DCrHS_9mk-jaLisOw",
   "fonte": "radiogarden",
   "regiao": "Beja"
  },
@@ -934,7 +934,7 @@
   "nome": "Rádio Despertar Voz de Estremoz FM 94.5",
   "logo": "",
   "local": "Estremoz, Portugal",
-  "url": "https://stream-291.surfernetwork.com/fx5n4m0xkwzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJmeDVuNG0weGt3enV2IiwiaG9zdCI6InN0cmVhbS0yOTEuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImppNTNFV1pjUnV5VXpwRjRDdG5SbEEiLCJpYXQiOjE3OTU5NjIyMjQsImV4cCI6MTc5NTk2MjI4NH0.XuOh70PSqnGtCxf2WaKng6Juq4BZmRTyQZ0Ez9FkT7k",
+  "url": "https://stream-291.surfernetwork.com/fx5n4m0xkwzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJmeDVuNG0weGt3enV2IiwiaG9zdCI6InN0cmVhbS0yOTEuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InVyTFYxOGswUV82M1ExeF9GNWVhS0EiLCJpYXQiOjE3OTU5OTI5NzYsImV4cCI6MTc5NTk5MzAzNn0.hkjgYNLGzUcFcSrPWg3IH8LU4_1ZazfY-YG3OHv1Mvk",
   "fonte": "radiogarden",
   "regiao": "Évora"
  },
@@ -1355,7 +1355,7 @@
   "nome": "Rádio Dom Fuas",
   "logo": "",
   "local": "Porto de Mós, Portugal",
-  "url": "https://radio.garden/api/ara/content/listen/saznO2zv/channel.mp3",
+  "url": "https://radiodomfuas.net/stream",
   "fonte": "radiogarden",
   "regiao": "Leiria"
  },
@@ -1707,7 +1707,7 @@
   "nome": "Mega Hits - Dance",
   "logo": "",
   "local": "Lisbon, Portugal",
-  "url": "https://22183.live.streamtheworld.com:443/MEGA_DANCEAAC.aac",
+  "url": "https://22533.live.streamtheworld.com:443/MEGA_DANCEAAC.aac",
   "fonte": "radiogarden",
   "regiao": "Lisboa"
  },
@@ -1719,14 +1719,14 @@
   "freq": "92 FM",
   "fonte": "tunein",
   "regiao": "Lisboa",
-  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/MEGA_HITSAAC.aac?dist=tunein&DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5NTk2MjI0MywiaXNzIjoidGlzcnYifQ.Hm0kIPEc6tYnnCCCtxEFtr2JygvMNpWT5R1_RiMmsfk"
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/MEGA_HITSAAC.aac?dist=tunein&DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5NTk5Mjk5MiwiaXNzIjoidGlzcnYifQ.rbwDcXmt1sN0tOuOjCNrwiTpehJV2r4eRI_Jt5t-8z0"
  },
  {
   "id": "rg-hpoysi5e",
   "nome": "Mega Hits 92.4 FM",
   "logo": "",
   "local": "Lisbon, Portugal",
-  "url": "https://23543.live.streamtheworld.com:443/MEGA_HITSAAC.aac",
+  "url": "https://27953.live.streamtheworld.com:443/MEGA_HITSAAC.aac",
   "fonte": "radiogarden",
   "regiao": "Lisboa"
  },
@@ -2128,7 +2128,7 @@
   "nome": "Radio Lusophonica",
   "logo": "",
   "local": "Cascais, Portugal",
-  "url": "http://n01.radiojar.com/dxkmh6hv1f8uv?rj-ttl=5&rj-tok=AAABoie5vykAJc9NM9ZQofCGVA",
+  "url": "http://n09.radiojar.com/dxkmh6hv1f8uv?rj-ttl=5&rj-tok=AAABoimO9bMAtKFsuTJldWtwWg",
   "fonte": "radiogarden",
   "regiao": "Lisboa"
  },
@@ -2258,7 +2258,7 @@
   "nome": "Rádio Olisipo",
   "logo": "",
   "local": "Lisbon, Portugal",
-  "url": "http://n01.radiojar.com/6x85cenb7ehvv?rj-ttl=5&rj-tok=AAABoie5tesAIHp-6thY69xfWg",
+  "url": "http://n04.radiojar.com/6x85cenb7ehvv?rj-ttl=5&rj-tok=AAABoimO6PAAhPMEoUTnNHqRYw",
   "fonte": "radiogarden",
   "regiao": "Lisboa"
  },
@@ -2370,7 +2370,7 @@
   "nome": "Rádio Renascença",
   "logo": "",
   "local": "Lisbon, Portugal",
-  "url": "https://19983.live.streamtheworld.com:443/RADIO_RENASCENCAAAC.aac",
+  "url": "https://25443.live.streamtheworld.com:443/RADIO_RENASCENCAAAC.aac",
   "fonte": "radiogarden",
   "regiao": "Lisboa"
  },
@@ -2674,14 +2674,14 @@
   "freq": "103 FM",
   "fonte": "tunein",
   "regiao": "Lisboa",
-  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_RENASCENCAAAC.aac?dist=tunein&DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5NTk2MjI0NCwiaXNzIjoidGlzcnYifQ.ESrA973xKV9liGrAJRPHdJROGwmeaV36JhqN65WaYhk"
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_RENASCENCAAAC.aac?dist=tunein&DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5NTk5Mjk5MywiaXNzIjoidGlzcnYifQ._pFFM4Yl0eiJeCK4kEN__iXu3GOKSv8lF6_--V2AbbY"
  },
  {
   "id": "rg-Ejy5Gaa6",
   "nome": "RFM",
   "logo": "",
   "local": "Lisbon, Portugal",
-  "url": "https://27753.live.streamtheworld.com:443/RFMAAC.aac",
+  "url": "https://29003.live.streamtheworld.com:443/RFMAAC.aac",
   "fonte": "radiogarden",
   "regiao": "Lisboa"
  },
@@ -2699,7 +2699,7 @@
   "nome": "RFM - 90's",
   "logo": "",
   "local": "Lisbon, Portugal",
-  "url": "https://29003.live.streamtheworld.com:443/RFM_90SAAC.aac",
+  "url": "https://23623.live.streamtheworld.com:443/RFM_90SAAC.aac",
   "fonte": "radiogarden",
   "regiao": "Lisboa"
  },
@@ -2708,7 +2708,7 @@
   "nome": "RFM - Dance IT",
   "logo": "",
   "local": "Lisbon, Portugal",
-  "url": "https://25553.live.streamtheworld.com:443/DANCEONTHEFLOORAAC.aac",
+  "url": "https://21223.live.streamtheworld.com:443/DANCEONTHEFLOORAAC.aac",
   "fonte": "radiogarden",
   "regiao": "Lisboa"
  },
@@ -2717,7 +2717,7 @@
   "nome": "RFM - Oceano Pacífico",
   "logo": "",
   "local": "Lisbon, Portugal",
-  "url": "https://22653.live.streamtheworld.com:443/OCEANPACIFICAAC.aac",
+  "url": "https://29053.live.streamtheworld.com:443/OCEANPACIFICAAC.aac",
   "fonte": "radiogarden",
   "regiao": "Lisboa"
  },
@@ -2726,7 +2726,7 @@
   "nome": "RFM - Oitenta's",
   "logo": "",
   "local": "Lisbon, Portugal",
-  "url": "https://29043.live.streamtheworld.com:443/GR80SRFMAAC.aac",
+  "url": "https://29023.live.streamtheworld.com:443/GR80SRFMAAC.aac",
   "fonte": "radiogarden",
   "regiao": "Lisboa"
  },
@@ -2735,7 +2735,7 @@
   "nome": "RFM - On the rock",
   "logo": "",
   "local": "Lisbon, Portugal",
-  "url": "https://22343.live.streamtheworld.com:443/RFMONTHEROCKAAC.aac",
+  "url": "https://29003.live.streamtheworld.com:443/RFMONTHEROCKAAC.aac",
   "fonte": "radiogarden",
   "regiao": "Lisboa"
  },
@@ -2747,7 +2747,7 @@
   "freq": "93 FM",
   "fonte": "tunein",
   "regiao": "Lisboa",
-  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RFM.mp3?dist=tunein&DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5NTk2MjI0NCwiaXNzIjoidGlzcnYifQ.ESrA973xKV9liGrAJRPHdJROGwmeaV36JhqN65WaYhk"
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RFM.mp3?dist=tunein&DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5NTk5Mjk5MywiaXNzIjoidGlzcnYifQ._pFFM4Yl0eiJeCK4kEN__iXu3GOKSv8lF6_--V2AbbY"
  },
  {
   "id": "rg-Qc_VMnv2",
@@ -2876,7 +2876,7 @@
   "nome": "Saudade Cidade",
   "logo": "",
   "local": "Amadora, Portugal",
-  "url": "https://stream-280.surfernetwork.com/q9k377tdzy8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJxOWszNzd0ZHp5OHV2IiwiaG9zdCI6InN0cmVhbS0yODAuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlNhZU91c1YyVFctdkcxSVdkaVRoalEiLCJpYXQiOjE3OTU5NjIyMTcsImV4cCI6MTc5NTk2MjI3N30.yxcGZ-yzrDGzmQfHC7ubDmL4j7Ykh3vxbuRCFHqI3Xg",
+  "url": "https://stream-280.surfernetwork.com/q9k377tdzy8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJxOWszNzd0ZHp5OHV2IiwiaG9zdCI6InN0cmVhbS0yODAuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlNRTUJleVdKVDl1bVZWOU5ad2dTdFEiLCJpYXQiOjE3OTU5OTI5NjgsImV4cCI6MTc5NTk5MzAyOH0.pviAN_cPNk4YgaQItkzp1-9t0VSDxTNwss51r0LgQoo",
   "fonte": "radiogarden",
   "regiao": "Lisboa"
  },
@@ -3080,7 +3080,7 @@
   "nome": "Radio Nostalgia Elvas",
   "logo": "",
   "local": "Elvas, Portugal",
-  "url": "https://stream-175.surfernetwork.com/y8ba1dguywzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5OGJhMWRndXl3enV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ik80ZjNGeHM5U3JhYUNKNUQ2OHJ4eVEiLCJpYXQiOjE3OTU5NjIyMTcsImV4cCI6MTc5NTk2MjI3N30.6zMQsx9bKfjfZWg8rDs90lWKSkTRfEd4UokFyVzSmZ8",
+  "url": "https://stream-175.surfernetwork.com/y8ba1dguywzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5OGJhMWRndXl3enV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImFIX183UFk2UmR5X19fX2t1NWZnLXciLCJpYXQiOjE3OTU5OTI5NjgsImV4cCI6MTc5NTk5MzAyOH0.JRCDbYDvKhjOrlYWvM6k8ot5RTrMtdkGMaXimhYqd-M",
   "fonte": "radiogarden",
   "regiao": "Portalegre"
  },
@@ -3117,7 +3117,7 @@
   "nome": "Radio Super Mundo Paulo Pintao",
   "logo": "",
   "local": "Portalegre, Portugal",
-  "url": "https://stream-178.surfernetwork.com/xg9rr7rc445vv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ4ZzlycjdyYzQ0NXZ2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjlqYnVTRFVFVE1tQ3Q4OTk5OHE5NHciLCJpYXQiOjE3OTU5NjIyMTYsImV4cCI6MTc5NTk2MjI3Nn0.IZ6aWPVCPCbT58tf3nPQVTh9j5hRlX02ZbTl-epkjaw",
+  "url": "https://stream-178.surfernetwork.com/xg9rr7rc445vv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ4ZzlycjdyYzQ0NXZ2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlZHeVl5eG9FUi02TXlmdnVXZGlINHciLCJpYXQiOjE3OTU5OTI5NjYsImV4cCI6MTc5NTk5MzAyNn0.qw2Lyy4cfUUBayxNzfNVXKtd763XvUKevd2in6W9jKo",
   "fonte": "radiogarden",
   "regiao": "Portalegre"
  },
@@ -3260,7 +3260,7 @@
   "nome": "ESRadioPT",
   "logo": "",
   "local": "Porto, Portugal",
-  "url": "https://stream-177.surfernetwork.com/izxt6zusclruv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJpenh0Nnp1c2NscnV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InRxUTFDeXR5UlhLdjY2czcxc1dOVnciLCJpYXQiOjE3OTU5NjIyMTMsImV4cCI6MTc5NTk2MjI3M30.IAsHDUxdqf4GBmQlpaz6nQrbcZTI2gcJhr6bgZCZb_w",
+  "url": "https://stream-177.surfernetwork.com/izxt6zusclruv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJpenh0Nnp1c2NscnV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlFGQ2RBV2hqUllXUzZ1NXRKd2pYX3ciLCJpYXQiOjE3OTU5OTI5NjMsImV4cCI6MTc5NTk5MzAyM30.FyFpCp5ERWoo1aVBNy9_O_n9LRnlJUzfIX4stlJNNww",
   "fonte": "radiogarden",
   "regiao": "Porto"
  },
@@ -3327,7 +3327,7 @@
   "nome": "MaisFM",
   "logo": "",
   "local": "Amarante, Portugal",
-  "url": "https://stream-178.surfernetwork.com/xgzzzrj4wrwuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ4Z3p6enJqNHdyd3V2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImNOV0lNRmRFUXctclM1bUtGMkZUSGciLCJpYXQiOjE3OTU5NjIyMjQsImV4cCI6MTc5NTk2MjI4NH0._SaPyCORlgssKlo70NAhsw2tslzmvEC1m8g5chaJeU8",
+  "url": "https://stream-178.surfernetwork.com/xgzzzrj4wrwuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ4Z3p6enJqNHdyd3V2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlQtTlhCcm45U0thaHRhcTd1TmltTmciLCJpYXQiOjE3OTU5OTI5NzUsImV4cCI6MTc5NTk5MzAzNX0.9-Ulx8Yb5xKyXwebmCEoA6zIfzCBzpkLzPsNneOMetg",
   "fonte": "radiogarden",
   "regiao": "Porto"
  },
@@ -4086,7 +4086,7 @@
   "freq": "93.7 FM",
   "fonte": "tunein",
   "regiao": "Porto",
-  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_RENASCENCAAAC.aac?dist=tunein&DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5NTk2MjI0NCwiaXNzIjoidGlzcnYifQ.ESrA973xKV9liGrAJRPHdJROGwmeaV36JhqN65WaYhk"
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_RENASCENCAAAC.aac?dist=tunein&DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5NTk5Mjk5MywiaXNzIjoidGlzcnYifQ._pFFM4Yl0eiJeCK4kEN__iXu3GOKSv8lF6_--V2AbbY"
  },
  {
   "id": "s343252",
@@ -4579,7 +4579,7 @@
   "nome": "MR80's",
   "logo": "",
   "local": "Setúbal, Portugal",
-  "url": "https://stream-179.surfernetwork.com/rgnxkctthm8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJyZ254a2N0dGhtOHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im5IT0ZlUnY2UnNtUWRtR1pqb1RaWlEiLCJpYXQiOjE3OTU5NjIyMTMsImV4cCI6MTc5NTk2MjI3M30.yU7XK5I3bSoeDQZx2WX9UjdKWNW6KC6SHk16-kJV0Js",
+  "url": "https://stream-179.surfernetwork.com/rgnxkctthm8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJyZ254a2N0dGhtOHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkxEejBOenhxUndHOTAyUXJ3QjNVdkEiLCJpYXQiOjE3OTU5OTI5NjMsImV4cCI6MTc5NTk5MzAyM30.AKdiLkW-NYZHuVWEO6TQ2KyqXzixVK2f95J7tmQMV9I",
   "fonte": "radiogarden",
   "regiao": "Setúbal"
  },
@@ -5531,7 +5531,7 @@
   "nome": "Cidade Radio",
   "logo": "",
   "local": "Silvã de Cima, Portugal",
-  "url": "https://stream-178.surfernetwork.com/70854g7k6s8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3MDg1NGc3azZzOHV2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImlUVVZtRWFTU3VLaFZ4SWgzakJ0RWciLCJpYXQiOjE3OTU5NjIyMjEsImV4cCI6MTc5NTk2MjI4MX0.LK3LT16pG_9kDzj5gify99W2vUbwhsL5SKaVh_7lgTM",
+  "url": "https://stream-178.surfernetwork.com/70854g7k6s8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3MDg1NGc3azZzOHV2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjNvRW44czFZUVQ2WFV4dDQ4ZnQwTUEiLCJpYXQiOjE3OTU5OTI5NzIsImV4cCI6MTc5NTk5MzAzMn0.EXej1PThEsXDRyhOQezesgMzAtUHlAUZ38baK-5u0ck",
   "fonte": "radiogarden",
   "regiao": ""
  },
@@ -5595,7 +5595,7 @@
   "nome": "Rádio Alpendorada",
   "logo": "",
   "local": "Alpendurada e Matos, Portugal",
-  "url": "https://audio.serv.pt:9316/streame",
+  "url": "https://radio.garden/api/ara/content/listen/GJE12EuA/channel.mp3",
   "fonte": "radiogarden",
   "regiao": ""
  },
@@ -5669,7 +5669,7 @@
   "nome": "Rádio Cultural da Filarmónica Pampilhosense",
   "logo": "",
   "local": "Pampilhosa, Portugal",
-  "url": "https://stream-175.surfernetwork.com/wgwvfzzgunhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ3Z3d2Znp6Z3VuaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InpsOVFRcXkzUklXRzh5N2NMMGU4OUEiLCJpYXQiOjE3OTU5NjIyMTcsImV4cCI6MTc5NTk2MjI3N30.xK5qi_RIPp9Wh-PIq8p1qP40z5kiBP_DWdFqXXPv2dI",
+  "url": "https://stream-175.surfernetwork.com/wgwvfzzgunhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ3Z3d2Znp6Z3VuaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjdJZkxJT1NtUWhtRTBWQnhHbzIycVEiLCJpYXQiOjE3OTU5OTI5NjgsImV4cCI6MTc5NTk5MzAyOH0.oG2z9sFNWVDdwWl7eXwvSELKpf0C0tKarx0v8BPuHpA",
   "fonte": "radiogarden",
   "regiao": ""
  },
@@ -5714,7 +5714,7 @@
   "nome": "Rádio Marmeleira",
   "logo": "",
   "local": "Marmeleira (Rio Maior), Portugal",
-  "url": "https://stream-176.surfernetwork.com/ymqxcfkr4a0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5bXF4Y2ZrcjRhMHV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ikx5RXJPdUNVUks2MEctWGZ0dGZJR2ciLCJpYXQiOjE3OTU5NjIyMjMsImV4cCI6MTc5NTk2MjI4M30.pRSf9BxURBbDfqnq6FiJKcDq5QwKg2mffNbm5o3msZs",
+  "url": "https://stream-176.surfernetwork.com/ymqxcfkr4a0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5bXF4Y2ZrcjRhMHV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im9CTk5aRGN4U25lNzZudmlMMTN2eEEiLCJpYXQiOjE3OTU5OTI5NzQsImV4cCI6MTc5NTk5MzAzNH0.MU04zltg0fE4gvEB94NfUY-v4k65_V6ARGqW_jNsBiI",
   "fonte": "radiogarden",
   "regiao": ""
  },
@@ -5777,7 +5777,7 @@
   "nome": "Rádio Onda Celta",
   "logo": "",
   "local": "Briteiros, Portugal",
-  "url": "https://stream-179.surfernetwork.com/fbzmurbgu22tv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJmYnptdXJiZ3UyMnR2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ik5Bb0hxQnNHU21PamFQa3BxYVg3aVEiLCJpYXQiOjE3OTU5NjIyMjMsImV4cCI6MTc5NTk2MjI4M30.Gc4mk99oRWst6FMZjgnLDJjzXSVhI2VNCzz5tha0tis",
+  "url": "https://stream-179.surfernetwork.com/fbzmurbgu22tv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJmYnptdXJiZ3UyMnR2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjhJNkJUZ1Y4UzlTa2t4M0k3VGNyNmciLCJpYXQiOjE3OTU5OTI5NzUsImV4cCI6MTc5NTk5MzAzNX0.AcWKW5-QtRfncr9csmkRrQi7nZyV6bH3IXGRmow3rA0",
   "fonte": "radiogarden",
   "regiao": ""
  },
@@ -5815,7 +5815,7 @@
   "nome": "Radio Redes Na Maré",
   "logo": "",
   "local": "Gandra, Viana do Castelo, Portugal",
-  "url": "https://stream-290.surfernetwork.com/2as8wjveo5dtv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIyYXM4d2p2ZW81ZHR2IiwiaG9zdCI6InN0cmVhbS0yOTAuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlRqa21Ta1JrU2RpdmdURUxoV2hvWnciLCJpYXQiOjE3OTU5NjIyMjIsImV4cCI6MTc5NTk2MjI4Mn0.KerdK5KGPBt7eapCR2W6McaQ_Iw_29B5lqh0sn2sC3U",
+  "url": "https://stream-290.surfernetwork.com/2as8wjveo5dtv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIyYXM4d2p2ZW81ZHR2IiwiaG9zdCI6InN0cmVhbS0yOTAuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImR5aVc5endvVGUyOW94VHQ5UHhuNUEiLCJpYXQiOjE3OTU5OTI5NzMsImV4cCI6MTc5NTk5MzAzM30.nl9AJk3BcIT2juduN_4ScTOVqR5vaUZjEQ8U_jCmcyY",
   "fonte": "radiogarden",
   "regiao": ""
  },
