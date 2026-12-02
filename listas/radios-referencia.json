@@ -1,1 +1,37 @@
-[]
+[
+ {
+  "nome": "Rádio Aveiro FM",
+  "url": "https://tinyurl.com/AntennaWebAveiro",
+  "logo": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Ftinyurl.com&size=128",
+  "fonte": "radio-browser",
+  "regiao": "Aveiro"
+ },
+ {
+  "nome": "Rádio Universitária do Algarve",
+  "url": "https://centova.radio.com.pt/proxy/037?mp=/stream",
+  "logo": "https://rua.pt/wp-content/uploads/2021/10/Rua2.svg",
+  "fonte": "radio-browser",
+  "regiao": "Faro"
+ },
+ {
+  "nome": "Rádio Lidador",
+  "url": "http://opml.radiotime.com/Tune.ashx?id=s18584",
+  "logo": "http://cdn-radiotime-logos.tunein.com/s18584q.png",
+  "fonte": "tunein",
+  "regiao": "Porto"
+ },
+ {
+  "nome": "Rádio Sagres FM",
+  "url": "http://opml.radiotime.com/Tune.ashx?id=s81809",
+  "logo": "http://cdn-radiotime-logos.tunein.com/s81809q.png",
+  "fonte": "tunein",
+  "regiao": "Faro"
+ },
+ {
+  "nome": "Rádio Voz do Marão",
+  "url": "https://radios.justweb.pt/8016/stream",
+  "logo": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradios.justweb.pt&size=128",
+  "fonte": "radio-browser",
+  "regiao": "Vila Real"
+ }
+]
