@@ -1,9 +1,9 @@
-Navegação: 178 rádios
+Navegação: 182 rádios
 Wikidata: 316 concelhos, 0 com distrito
 Depois de procurar 359 termos: 5918 rádios (antes de confirmar o país)
-Confirmadas em Portugal: 319
+Confirmadas em Portugal: 323
 Radio Garden: 172 lugares em Portugal, 317 rádios
-Guardadas: 636 | sem distrito: 46
+Guardadas: 640 | sem distrito: 45
 
 Sem distrito (localização do TuneIn):
   91FM Radio — Óbidos Municipality, Portugal
@@ -26,7 +26,6 @@ Sem distrito (localização do TuneIn):
   Rádio Clube São Mamede — Deocriste, Portugal
   Rádio Condestável 91.3 FM — Cernache do Bonjardim, Portugal
   Rádio Cultural da Filarmónica Pampilhosense — Pampilhosa, Portugal
-  RADIO DA MARIA — Portugal
   Rádio Freamunde — Freamunde, Portugal
   Radio Luso Europeu — Angeja, Portugal
   Radio Marinhais FM 102.5 — Marinhais, Portugal
