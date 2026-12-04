@@ -1,16 +1,12 @@
 Lista de referência: 226 rádios locais
-Já estavam nas listas: 157
-Encontradas agora (TuneIn / Radio Garden / Radio Browser): 4
+Já estavam nas listas: 161
+Encontradas agora (TuneIn / Radio Garden / Radio Browser): 0
 Ainda em falta (sem emissão online conhecida, ou fecharam desde 2007): 65
 
-  + Rádio Universitária do Algarve  (radio-browser)
-  + Rádio Lidador  (tunein)
-  + Rádio Antena Miróbriga  (radio-browser)
-  + Rádio Sagres FM  (tunein)
 
   - Rádio RTA — Albufeira
-        visto: TuneIn: Rádio ROCK
         visto: TuneIn: Rádio Melody
+        visto: TuneIn: Rádio ROCK
         visto: TuneIn: Rádio Jih
         visto: TuneIn: Web Rádio Fraternidade
         visto: TuneIn: SpiritLive
@@ -23,12 +19,12 @@ Ainda em falta (sem emissão online conhecida, ou fecharam desde 2007): 65
         visto: TuneIn: Rádio Jih
         visto: TuneIn: Web Rádio Fraternidade
         visto: TuneIn: Elijah Radio
-        visto: TuneIn: Aloha Joe's Hawaiian Radio
         visto: TuneIn: Aloha Joe's Tiki Radio
         visto: TuneIn: ALOHA
+        visto: TuneIn: Aloha Joe's Hawaiian Radio
   - Rádio Bonfim — Alpiarça
-        visto: TuneIn: Rádio Melody
         visto: TuneIn: Rádio ROCK
+        visto: TuneIn: Rádio Melody
         visto: TuneIn: Rádio Jih
         visto: TuneIn: Web Rádio Fraternidade
         visto: TuneIn: Bøne.FM
@@ -62,8 +58,8 @@ Ainda em falta (sem emissão online conhecida, ou fecharam desde 2007): 65
         visto: TuneIn: Grupo de emisoras INTEGRANTES de la CADENA 3 ARGENTINA
   - Rádio Ilha — Angra do Heroísmo - Açores
         visto: TuneIn: Rádio Ingleses
-        visto: TuneIn: Rádio ROCK
         visto: TuneIn: Rádio Melody
+        visto: TuneIn: Rádio ROCK
         visto: TuneIn: Ilha do Mel FM
         visto: TuneIn: Ilha Music Radio
         visto: TuneIn: Ilha do Sal FM
@@ -79,8 +75,8 @@ Ainda em falta (sem emissão online conhecida, ou fecharam desde 2007): 65
         visto: TuneIn: ASAMBLEAS CRISTIANAS RADIO
         visto: TuneIn: Asambleas Cristianas Radio
   - Rádio Batalha — Batalha
-        visto: TuneIn: Rádio Melody
         visto: TuneIn: Rádio ROCK
+        visto: TuneIn: Rádio Melody
         visto: TuneIn: Rádio Jih
         visto: TuneIn: Web Rádio Fraternidade
         visto: TuneIn: Bethel Radio
@@ -97,8 +93,8 @@ Ainda em falta (sem emissão online conhecida, ou fecharam desde 2007): 65
         visto: TuneIn: Maranatha Radio Ministries
         visto: TuneIn: Maranata
   - Rádio Alfândega — Alfândega da Fé
-        visto: TuneIn: Rádio ROCK
         visto: TuneIn: Rádio Melody
+        visto: TuneIn: Rádio ROCK
         visto: TuneIn: Rádio Jih
         visto: TuneIn: Web Rádio Fraternidade
         visto: TuneIn: A.M. Eleven Hundred K.F.A.X.
@@ -106,8 +102,8 @@ Ainda em falta (sem emissão online conhecida, ou fecharam desde 2007): 65
         visto: TuneIn: 21 Eleven Internet Radio
         visto: TuneIn: Gospel Highway Eleven - Não suportado
   - Rádio Cadaval — Cadaval
-        visto: TuneIn: Rádio Melody
         visto: TuneIn: Rádio ROCK
+        visto: TuneIn: Rádio Melody
         visto: TuneIn: Rádio Jih
         visto: TuneIn: Web Rádio Fraternidade
         visto: TuneIn: GothVille Radio
@@ -116,8 +112,8 @@ Ainda em falta (sem emissão online conhecida, ou fecharam desde 2007): 65
         visto: TuneIn: K-Devil FM - Não suportado
   - Rádio Caldas — Caldas da Rainha
         visto: TuneIn: Rádio Caldas
-        visto: TuneIn: Rádio ROCK
         visto: TuneIn: Rádio Melody
+        visto: TuneIn: Rádio ROCK
         visto: TuneIn: Rádio Jih
         visto: TuneIn: Radio Cóndor
         visto: TuneIn: Voces Fm
@@ -125,8 +121,8 @@ Ainda em falta (sem emissão online conhecida, ou fecharam desde 2007): 65
         visto: TuneIn: Rádio Cidade Poços de Caldas
   - Rádio Cartaxo — Cartaxo
         visto: TuneIn: Tejo Rádio Jornal
-        visto: TuneIn: Rádio Melody
         visto: TuneIn: Rádio ROCK
+        visto: TuneIn: Rádio Melody
         visto: TuneIn: Rádio Jih
         visto: TuneIn: Web Radio Kimera
         visto: TuneIn: Tropicana Cartagena
@@ -134,8 +130,8 @@ Ainda em falta (sem emissão online conhecida, ou fecharam desde 2007): 65
         visto: Radio Garden: None (None)
   - Rádio Juventude — Castelo Branco
         visto: TuneIn: Rádio Juventude Peruíbe
-        visto: TuneIn: Rádio Melody
         visto: TuneIn: Rádio ROCK
+        visto: TuneIn: Rádio Melody
         visto: TuneIn: Rádio Jih
         visto: TuneIn: Radio Juventud
         visto: TuneIn: Radio Juventud de Canarias
@@ -170,8 +166,8 @@ Ainda em falta (sem emissão online conhecida, ou fecharam desde 2007): 65
         visto: TuneIn: Radio Tv Espectaculo
   - Rádio Atlântico Sul — Lagos
         visto: TuneIn: Emisora Atlántico
-        visto: TuneIn: Rádio Melody
         visto: TuneIn: Rádio Estação Sul
+        visto: TuneIn: Rádio Melody
         visto: TuneIn: Rádio ROCK
         visto: TuneIn: Radio Atlantico
         visto: TuneIn: Radio Atlantico Kizomba
@@ -188,8 +184,8 @@ Ainda em falta (sem emissão online conhecida, ou fecharam desde 2007): 65
         visto: TuneIn: Soul Central Radio
   - Rádio 94 Leiria — Leiria
         visto: TuneIn: Rádio 94 FM
-        visto: TuneIn: Rádio ROCK
         visto: TuneIn: Rádio Melody
+        visto: TuneIn: Rádio ROCK
         visto: TuneIn: Rádio Jih
         visto: TuneIn: Radio Observador
         visto: TuneIn: Radio Cister
@@ -239,8 +235,8 @@ Ainda em falta (sem emissão online conhecida, ou fecharam desde 2007): 65
         visto: TuneIn: Radio Nosara
         visto: TuneIn: The Best Mix WNSR
   - Rádio Nordeste — Nordeste - Açores
-        visto: TuneIn: Rádio ROCK
         visto: TuneIn: Rádio Melody
+        visto: TuneIn: Rádio ROCK
         visto: TuneIn: Rádio Toca Forró
         visto: TuneIn: Rádio Jih
         visto: TuneIn: La Sabrosura del Nordeste
@@ -251,7 +247,7 @@ Ainda em falta (sem emissão online conhecida, ou fecharam desde 2007): 65
         visto: TuneIn: Rádio Litoral
         visto: TuneIn: Litoral FM
         visto: TuneIn: Litoral Oro
-        visto: TuneIn: Rádio Melody
+        visto: TuneIn: Rádio ROCK
         visto: TuneIn: RADIO LITORAL FM CABO FRIO
         visto: TuneIn: SER Madrid Oeste
         visto: TuneIn: Beats Radio
@@ -263,12 +259,12 @@ Ainda em falta (sem emissão online conhecida, ou fecharam desde 2007): 65
         visto: TuneIn: Web Rádio Fraternidade
         visto: TuneIn: Rádio Amigos do Sertanejo
         visto: TuneIn: UNIVERSALLYT RADIO
+        visto: TuneIn: Radio Capão FM 90,9
         visto: TuneIn: Radio Cine Paradiso
-        visto: TuneIn: ZOE fm
   - Rádio Restauração — Olhão
         visto: TuneIn: Rádio Restauração
-        visto: TuneIn: Rádio Melody
         visto: TuneIn: Rádio ROCK
+        visto: TuneIn: Rádio Melody
         visto: TuneIn: Rádio Jih
         visto: TuneIn: Restauración
         visto: TuneIn: The Rooster
@@ -309,16 +305,16 @@ Ainda em falta (sem emissão online conhecida, ou fecharam desde 2007): 65
         visto: TuneIn: LandesWelle Thüringen Mitte
   - Rádio S. Miguel Penela — Penela
         visto: TuneIn: Radio San Miguel El Salvador
-        visto: TuneIn: Rádio ROCK
         visto: TuneIn: Rádio Melody
+        visto: TuneIn: Rádio ROCK
         visto: TuneIn: RADIO SAN MIGUEL
         visto: TuneIn: Luis Miguel Radio Tu & Yo
         visto: TuneIn: Radio Cret 1080 AM
         visto: TuneIn: Radio Peniel
         visto: TuneIn: BNL
   - Rádio Tempos Livres — Ponte de Sor
-        visto: TuneIn: Rádio ROCK
         visto: TuneIn: Rádio Melody
+        visto: TuneIn: Rádio ROCK
         visto: TuneIn: Rádio Jih
         visto: TuneIn: Web Rádio Fraternidade
         visto: TuneIn: Tempo FM
@@ -332,8 +328,8 @@ Ainda em falta (sem emissão online conhecida, ou fecharam desde 2007): 65
         visto: TuneIn: Rádio Jih
         visto: TuneIn: GRD Terra Radio
         visto: TuneIn: Terra Prime Radio Online
-        visto: TuneIn: Terra
         visto: TuneIn: GRD Terra Noël
+        visto: TuneIn: Terra
   - Rádio Costa d'Oiro — Portimão
         visto: TuneIn: RADIO COSTA  FM
         visto: TuneIn: Costa Blanca Radio
@@ -353,14 +349,14 @@ Ainda em falta (sem emissão online conhecida, ou fecharam desde 2007): 65
         visto: TuneIn: Costa Del Mar - Chillout
         visto: TuneIn: Costa Del Mar - Deep-House
   - Rádio Povoação — Povoação - Açores
-        visto: TuneIn: Rádio ROCK
         visto: TuneIn: Rádio Melody
+        visto: TuneIn: Rádio ROCK
         visto: TuneIn: Rádio Jih
         visto: TuneIn: Web Rádio Fraternidade
         visto: TuneIn: BEVEIK RADIJAS
         visto: TuneIn: BFC Classique
         visto: TuneIn: EL SR BIVACHI
-        visto: TuneIn: WPFC - Não suportado
+        visto: TuneIn: WBVC - Não suportado
   - Rádio Reguengos de Monsaraz — Reguengos de Monsaraz
         visto: TuneIn: Rádio Voz Reguengos 99.0 FM
         visto: TuneIn: Rádio Melody
@@ -371,8 +367,8 @@ Ainda em falta (sem emissão online conhecida, ou fecharam desde 2007): 65
         visto: TuneIn: RADIO DIEZ RECONQUISTA
         visto: TuneIn: FiestaCaribeRadio
   - Rádio Girão — Ribeira Brava - Madeira
-        visto: TuneIn: Rádio Melody
         visto: TuneIn: Rádio ROCK
+        visto: TuneIn: Rádio Melody
         visto: TuneIn: Rádio Jih
         visto: TuneIn: Web Rádio Fraternidade
         visto: TuneIn: Radio Kerry
@@ -399,8 +395,8 @@ Ainda em falta (sem emissão online conhecida, ou fecharam desde 2007): 65
         visto: TuneIn: Jazz Radio by Maestro - Swingin'
   - Rádio Águia Azul — Santa Maria da Feira
         visto: TuneIn: Rádio Guia Patos
-        visto: TuneIn: Rádio ROCK
         visto: TuneIn: Rádio Melody
+        visto: TuneIn: Rádio ROCK
         visto: TuneIn: Rádio Jih
         visto: TuneIn: Hostal Azul Radio
         visto: TuneIn: CADENA AZUL RADIO
@@ -408,16 +404,16 @@ Ainda em falta (sem emissão online conhecida, ou fecharam desde 2007): 65
         visto: TuneIn: Azul FM
   - Rádio Santana — Santana - Madeira
         visto: TuneIn: Rádio Santana FM
-        visto: TuneIn: Rádio Melody
         visto: TuneIn: Rádio ROCK
+        visto: TuneIn: Rádio Melody
         visto: TuneIn: Rádio Jih
-        visto: TuneIn: Radio Studio Star
         visto: TuneIn: Santana FM
         visto: TuneIn: Radio Santana Breda
+        visto: TuneIn: The Fox
         visto: TuneIn: RTP Antena 1 Madeira
   - Rádio Pernes — Santarém
-        visto: TuneIn: Rádio Melody
         visto: TuneIn: Rádio ROCK
+        visto: TuneIn: Rádio Melody
         visto: TuneIn: Rádio Jih
         visto: TuneIn: Web Rádio Fraternidade
         visto: TuneIn: RADIO PRINCIPIOS David Hormachea
@@ -440,11 +436,11 @@ Ainda em falta (sem emissão online conhecida, ou fecharam desde 2007): 65
         visto: TuneIn: Web Rádio Fraternidade
         visto: TuneIn: cais
         visto: TuneIn: KS95
-        visto: TuneIn: C95
         visto: TuneIn: 2X Radio
+        visto: TuneIn: K104.7
   - Rádio Sátão — Sátão
-        visto: TuneIn: Rádio Melody
         visto: TuneIn: Rádio ROCK
+        visto: TuneIn: Rádio Melody
         visto: TuneIn: Rádio Jih
         visto: TuneIn: Web Rádio Fraternidade
         visto: TuneIn: La Zeta
@@ -475,13 +471,13 @@ Ainda em falta (sem emissão online conhecida, ou fecharam desde 2007): 65
         visto: TuneIn: Rádio Jih
         visto: TuneIn: Web Rádio Fraternidade
         visto: TuneIn: ROCK ANTENNE 90er Rock
+        visto: TuneIn: Radio AJ Shock
+        visto: TuneIn: Radio Consejero Fiel
         visto: TuneIn: OASIS NETWORK
-        visto: TuneIn: 96.9 The Oasis
-        visto: TuneIn: Oasis Radio
   - Rádio Ao Tom Dela — Tondela
         visto: TuneIn: Bob and Tom Radio
-        visto: TuneIn: Rádio Melody
         visto: TuneIn: Rádio ROCK
+        visto: TuneIn: Rádio Melody
         visto: TuneIn: Rádio Jih
         visto: TuneIn: Tom Tom Web Radio
         visto: TuneIn: Radio Tom Brasil
@@ -497,14 +493,14 @@ Ainda em falta (sem emissão online conhecida, ou fecharam desde 2007): 65
         visto: TuneIn: SER Benidorm
         visto: TuneIn: Florida Panthers
   - Rádio Trofa — Trofa
-        visto: TuneIn: Rádio ROCK
         visto: TuneIn: Rádio Melody
+        visto: TuneIn: Rádio ROCK
         visto: TuneIn: Rádio Jih
         visto: TuneIn: Web Rádio Fraternidade
         visto: TuneIn: La Trova Radio
         visto: TuneIn: 97.1 The Drive
         visto: TuneIn: The Drive Tucson
-        visto: TuneIn: Radio Tarifa
+        visto: TuneIn: The Drive
   - Rádio Nova Contrasta — Valença
         visto: TuneIn: Rádio Nova Atalaia
         visto: TuneIn: Rádio Nova FM
@@ -516,13 +512,13 @@ Ainda em falta (sem emissão online conhecida, ou fecharam desde 2007): 65
         visto: TuneIn: COPE Valencia
   - Rádio Vila de Rei — Vila de Rei
         visto: TuneIn: Ràdio Molins de Rei
-        visto: TuneIn: Rádio Melody
         visto: TuneIn: Rádio ROCK
+        visto: TuneIn: Rádio Melody
         visto: TuneIn: Rádio Jih
         visto: TuneIn: IPC VILA NASSER
+        visto: TuneIn: Radio Vila Barra Web
         visto: TuneIn: COPE Ávila
         visto: TuneIn: SER Ávila
-        visto: TuneIn: Ràdio Vila
   - Rádio Foz do Ave — Vila do Conde
         visto: TuneIn: Rádio Cultura Foz
         visto: TuneIn: Rádio ROCK
@@ -542,14 +538,14 @@ Ainda em falta (sem emissão online conhecida, ou fecharam desde 2007): 65
         visto: TuneIn: Lazer 99.3 & 98.5
         visto: TuneIn: Laser 101
   - Rádio Vila Franca — Vila Franca do Campo - Açores
-        visto: TuneIn: Rádio ROCK
         visto: TuneIn: Rádio Melody
+        visto: TuneIn: Rádio ROCK
         visto: TuneIn: Rádio Jih
         visto: TuneIn: Web Rádio Fraternidade
         visto: TuneIn: IPC VILA NASSER
+        visto: TuneIn: Radio Vila Barra Web
         visto: TuneIn: COPE Ávila
         visto: TuneIn: SER Ávila
-        visto: TuneIn: Ràdio Vila
   - Rádio Cultural de Cerveira — Vila Nova de Cerveira
         visto: TuneIn: Radio Cultural TGN
         visto: TuneIn: Radio Cultural Amigos
@@ -569,8 +565,8 @@ Ainda em falta (sem emissão online conhecida, ou fecharam desde 2007): 65
         visto: TuneIn: Radio Nova
         visto: TuneIn: Radio NOVA 100
   - Rádio Vinhais — Vinhais
-        visto: TuneIn: Rádio ROCK
         visto: TuneIn: Rádio Melody
+        visto: TuneIn: Rádio ROCK
         visto: TuneIn: Rádio Jih
         visto: TuneIn: Web Rádio Fraternidade
         visto: TuneIn: ORF Radio Wien
@@ -586,3 +582,6 @@ Ainda em falta (sem emissão online conhecida, ou fecharam desde 2007): 65
         visto: TuneIn: WESL RADIO
         visto: TuneIn: radio visual
         visto: TuneIn: Visual FM
+
+Erros nas fontes:
+  Radio Browser: <urlopen error [Errno -2] Name or service not known>
